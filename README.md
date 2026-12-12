@@ -32,8 +32,8 @@ I choose architecture based on data control, privacy, latency, cost and maintena
 
 - [**MOTOYAMA.ONE**](https://motoyama.one) — My professional portfolio and services site, presenting commercial and personal web projects.
 - [**HINDUISM.RU**](https://hinduism.ru) — An educational platform and structured knowledge base with search and editorial workflows. Built with Next.js, React, TypeScript, PostgreSQL and Prisma ORM.
-- [**MOTOYAMA AI**](https://ai.motoyama.one) — Independent engineering project for architecture, adaptation and integration of applied AI systems, grounded in my own operational AI infrastructure. Its public website is live in production and separate from my personal AI platform.
-- [**PASSPORT**](https://passport.motoyama.one) — A multilingual engineering project for technical documentation, website handover, acceptance checks and subsequent maintenance.
+- [**MOTOYAMA AI**](https://ai.motoyama.one) — Independent engineering project for architecture, adaptation and integration of applied AI systems, grounded in my own operational AI infrastructure. Its public website is live in production and separate from my personal AI platform. [Engineering repository](https://github.com/motoyama-dev/motoyama-ai-architecture).
+- [**PASSPORT**](https://passport.motoyama.one) — A multilingual engineering project for technical documentation, website handover, acceptance checks and subsequent maintenance. [Engineering repository](https://github.com/motoyama-dev/motoyama-passport-framework).
 - [**The Under MATRIX**](https://theundermatrix.com) — Interactive project directory with category navigation and live filtering.
 - [**MOTOYAMA.ORG**](https://motoyama.org) — Interactive personal website using JavaScript modules and Canvas, with responsive rendering and pointer and touch controls.
 - [**Frontend project collection**](https://github.com/motoyama-dev/landing-pages-collection-main) — 12 standalone responsive projects and interactive concepts. [Live gallery](https://motoyama-dev.github.io/landing-pages-collection-main).
